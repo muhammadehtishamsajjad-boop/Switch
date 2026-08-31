@@ -3,331 +3,417 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Switch — Make the switch, effortlessly</title>
-  <meta name="description" content="Switch helps you take control of your subscriptions, plans, and services — compare, switch, and save, all in one place." />
+  <title>SWITCH Protocol — Make Capital Executable</title>
+  <meta name="description" content="SWITCH turns locked liquidity into FluxShares — a liquid, composable position — then routes it through private, MEV-aware execution with AI-driven risk intelligence watching every move." />
   <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Public+Sans:wght@400;500;600;700&family=Fragment+Mono&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="css/styles.css" />
 </head>
 <body>
 
-  <!-- Header -->
-  <header class="header" id="header">
-    <div class="container header-inner">
-      <a href="#top" class="logo">
-        <span class="logo-mark">S</span>
-        <span class="logo-text">Switch</span>
-      </a>
-
-      <nav class="nav" id="nav">
-        <a href="#features">Features</a>
-        <a href="#how-it-works">How it works</a>
-        <a href="#pricing">Pricing</a>
-        <a href="#faq">FAQ</a>
-        <a href="#contact">Contact</a>
-      </nav>
-
-      <div class="header-actions">
-        <a href="#contact" class="btn btn-ghost">Log in</a>
-        <a href="#contact" class="btn btn-primary">Get started</a>
-      </div>
-
-      <button class="nav-toggle" id="navToggle" aria-label="Toggle menu" aria-expanded="false">
-        <span></span><span></span><span></span>
+<header id="header">
+  <div class="nav-shell">
+    <a class="wordmark" href="#top">SWITCH</a>
+    <nav class="links" id="navLinks">
+      <a href="#pillars">Protocol</a>
+      <a href="#architecture">Architecture</a>
+      <a href="#fluxshares">FluxShares</a>
+      <a href="#modules">Modules</a>
+      <a href="#roadmap">Roadmap</a>
+      <a href="#faq">FAQ</a>
+    </nav>
+    <div class="nav-cta">
+      <a class="btn btn-ghost" href="#risk">Risk Framework</a>
+      <a class="btn btn-primary" href="#architecture">Explore the Network</a>
+      <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation" aria-expanded="false">
+        <svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.4"><line x1="1" y1="4" x2="15" y2="4"/><line x1="1" y1="8" x2="15" y2="8"/><line x1="1" y1="12" x2="15" y2="12"/></svg>
       </button>
     </div>
-  </header>
+  </div>
+</header>
 
-  <!-- Hero -->
-  <section class="hero" id="top">
-    <div class="container hero-inner">
-      <div class="hero-copy">
-        <p class="eyebrow">Now live</p>
-        <h1>Make the switch.<br>Keep more of what's yours.</h1>
-        <p class="hero-sub">
-          Switch compares your bills, subscriptions, and plans, then switches you to
-          better deals automatically — no calls, no forms, no hassle.
-        </p>
-        <form class="hero-form" id="heroForm">
-          <input type="email" placeholder="Enter your email" required aria-label="Email address" />
-          <button type="submit" class="btn btn-primary">Start saving</button>
-        </form>
-        <p class="hero-note">Free to try &middot; No credit card required &middot; Cancel anytime</p>
+<main id="top">
 
-        <div class="hero-stats">
-          <div>
-            <strong>128,000+</strong>
-            <span>switches made</span>
-          </div>
-          <div>
-            <strong>$412</strong>
-            <span>avg. yearly savings</span>
-          </div>
-          <div>
-            <strong>4.9/5</strong>
-            <span>average rating</span>
-          </div>
-        </div>
+  <!-- HERO -->
+  <section class="hero" id="hero">
+    <div class="wrap hero-inner">
+      <p class="eyebrow reveal">Switch Protocol — Network V1.0</p>
+      <h1 class="reveal">Make capital <em>executable.</em></h1>
+      <p class="hero-sub reveal">SWITCH turns locked liquidity into <strong>FluxShares</strong> — a liquid, composable position — then routes it through private, MEV-aware execution with AI-driven risk intelligence watching every move.</p>
+      <div class="hero-ctas reveal">
+        <a class="btn btn-primary" href="#architecture">
+          Explore the Architecture
+          <svg viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 11 11 3M11 3H5M11 3v6"/></svg>
+        </a>
+        <a class="btn btn-ghost" href="#modules">See the Modules</a>
       </div>
 
-      <div class="hero-art" aria-hidden="true">
-        <div class="card card-1">
-          <div class="card-row"><span class="dot dot-green"></span> Energy plan switched</div>
-          <div class="card-amt">+ $186 saved</div>
+      <div class="vault-dial reveal" aria-hidden="true">
+        <div class="ring r1"></div>
+        <div class="ring r2"></div>
+        <div class="ring r3"></div>
+        <div class="core"><span>SwitchMind</span></div>
+      </div>
+
+      <div class="hero-figures reveal">
+        <div><div class="fig-num" data-count="7" data-format="roman">0</div><div class="fig-cap">Architecture Layers</div></div>
+        <div><div class="fig-num" data-count="9" data-format="roman">0</div><div class="fig-cap">Core Modules</div></div>
+        <div><div class="fig-num" data-count="11" data-format="roman">0</div><div class="fig-cap">Risk Categories</div></div>
+        <div><div class="fig-num">1.0</div><div class="fig-cap">Protocol Status</div></div>
+      </div>
+    </div>
+
+    <div class="module-strip reveal" aria-hidden="true">
+      <div class="wrap">
+        <ul>
+          <li>FlowLayer</li><li>FluxShares</li><li>FlowMesh</li><li>IntentFlow</li>
+          <li>PreFlight</li><li>ShieldRoute</li><li>ZeroVeil</li><li>SwitchMind</li><li>Shadow Markets</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- PILLARS -->
+  <section id="pillars">
+    <div class="wrap">
+      <div class="section-head center reveal">
+        <p class="eyebrow" style="justify-content:center;">Three Rails, One Network</p>
+        <h2 class="h2">Everything capital<br>needs to move</h2>
+      </div>
+      <div class="grid cols-3" style="margin-top:56px;">
+        <div class="plaque reveal">
+          <span class="rail-num">Rail 01</span>
+          <h3>FlowLayer</h3>
+          <p>The core capital layer — deploying, allocating, and accounting for productive positions across every supported strategy.</p>
         </div>
-        <div class="card card-2">
-          <div class="card-row"><span class="dot dot-blue"></span> Insurance switched</div>
-          <div class="card-amt">+ $94 saved</div>
+        <div class="plaque reveal">
+          <span class="rail-num">Rail 02</span>
+          <h3>FluxShares</h3>
+          <p>A standardized, transferable representation of your productive capital — composable with the rest of DeFi, not locked away.</p>
         </div>
-        <div class="card card-3">
-          <div class="card-row"><span class="dot dot-purple"></span> Internet plan switched</div>
-          <div class="card-amt">+ $132 saved</div>
+        <div class="plaque reveal">
+          <span class="rail-num">Rail 03</span>
+          <h3>ZeroVeil + ShieldRoute</h3>
+          <p>Execution that minimizes what the chain doesn't need to see — routed to reduce avoidable MEV exposure.</p>
         </div>
       </div>
     </div>
   </section>
 
-  <!-- Logos -->
-  <section class="logos">
-    <div class="container">
-      <p class="logos-label">Trusted by people who switched from</p>
-      <div class="logos-row">
-        <span>Legacy Energy Co.</span>
-        <span>OldGuard Insurance</span>
-        <span>SlowNet ISP</span>
-        <span>PayMore Mobile</span>
-        <span>StaticBank</span>
+  <!-- PROBLEM / SOLUTION -->
+  <section id="compare">
+    <div class="wrap">
+      <div class="section-head center reveal">
+        <p class="eyebrow" style="justify-content:center;">The Shift</p>
+        <h2 class="h2">Productive shouldn't<br>mean stuck</h2>
       </div>
-    </div>
-  </section>
-
-  <!-- Features -->
-  <section class="features" id="features">
-    <div class="container">
-      <div class="section-head">
-        <p class="eyebrow">Why Switch</p>
-        <h2>Everything you need to stop overpaying</h2>
-        <p class="section-sub">One dashboard for every bill and subscription you have — with the busywork done for you.</p>
-      </div>
-
-      <div class="feature-grid">
-        <div class="feature-card">
-          <div class="feature-icon">⚡</div>
-          <h3>Instant comparisons</h3>
-          <p>See how your current plans stack up against the market in seconds, across energy, internet, mobile, and insurance.</p>
-        </div>
-        <div class="feature-card">
-          <div class="feature-icon">🔄</div>
-          <h3>Automatic switching</h3>
-          <p>Approve a better deal and we handle the paperwork, cancellations, and transfers — start to finish.</p>
-        </div>
-        <div class="feature-card">
-          <div class="feature-icon">🔔</div>
-          <h3>Price-hike alerts</h3>
-          <p>Get notified the moment a provider raises your rate, so you can switch before it hits your bill.</p>
-        </div>
-        <div class="feature-card">
-          <div class="feature-icon">🔒</div>
-          <h3>Bank-level security</h3>
-          <p>Your data is encrypted end-to-end. We never sell your information, ever.</p>
-        </div>
-        <div class="feature-card">
-          <div class="feature-icon">📊</div>
-          <h3>Savings tracker</h3>
-          <p>Watch your total savings grow in real time with a clear, simple dashboard.</p>
-        </div>
-        <div class="feature-card">
-          <div class="feature-icon">🤝</div>
-          <h3>Real human support</h3>
-          <p>Stuck on something? Our support team replies in under an hour, every day of the week.</p>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- How it works -->
-  <section class="how" id="how-it-works">
-    <div class="container">
-      <div class="section-head">
-        <p class="eyebrow">How it works</p>
-        <h2>Three steps to a better deal</h2>
-      </div>
-
-      <div class="steps">
-        <div class="step">
-          <div class="step-num">1</div>
-          <h3>Connect your bills</h3>
-          <p>Securely link your accounts or upload a recent bill — it takes about two minutes.</p>
-        </div>
-        <div class="step">
-          <div class="step-num">2</div>
-          <h3>Get matched</h3>
-          <p>We scan the market and show you every plan that beats what you're paying now.</p>
-        </div>
-        <div class="step">
-          <div class="step-num">3</div>
-          <h3>Switch with one tap</h3>
-          <p>Approve the switch and we take care of the rest. No calls, no hold music.</p>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- Testimonials -->
-  <section class="testimonials">
-    <div class="container">
-      <div class="section-head">
-        <p class="eyebrow">Loved by switchers</p>
-        <h2>Don't just take our word for it</h2>
-      </div>
-
-      <div class="testimonial-grid">
-        <blockquote class="testimonial">
-          <p>"I switched my energy and internet in the same afternoon. Saved almost $300 a year without lifting a finger."</p>
-          <footer>— Amara O., Homeowner</footer>
-        </blockquote>
-        <blockquote class="testimonial">
-          <p>"The price-hike alert paid for itself in the first month. I switched before the new rate even kicked in."</p>
-          <footer>— Daniel K., Renter</footer>
-        </blockquote>
-        <blockquote class="testimonial">
-          <p>"Genuinely the easiest thing I've done all year. Support answered my question in ten minutes."</p>
-          <footer>— Priya S., Small business owner</footer>
-        </blockquote>
-      </div>
-    </div>
-  </section>
-
-  <!-- Pricing -->
-  <section class="pricing" id="pricing">
-    <div class="container">
-      <div class="section-head">
-        <p class="eyebrow">Pricing</p>
-        <h2>Simple plans, no lock-in</h2>
-        <p class="section-sub">Start free. Upgrade only if you want us watching every bill for you.</p>
-      </div>
-
-      <div class="pricing-grid">
-        <div class="price-card">
-          <h3>Free</h3>
-          <p class="price">$0<span>/mo</span></p>
-          <p class="price-desc">Compare and switch on your own terms.</p>
+      <div class="compare-wrap reveal">
+        <div class="compare-col old">
+          <span class="compare-label">The Old Way</span>
           <ul>
-            <li>Unlimited comparisons</li>
-            <li>Manual switching</li>
-            <li>Savings tracker</li>
-            <li>Email support</li>
+            <li>Capital locked inside rigid LP positions</li>
+            <li>Liquidity fragmented across dozens of venues</li>
+            <li>Public transactions leak size, direction, and intent</li>
+            <li>Manual routing, slippage, and gas math on every trade</li>
           </ul>
-          <a href="#contact" class="btn btn-outline">Get started</a>
         </div>
-
-        <div class="price-card price-featured">
-          <p class="price-badge">Most popular</p>
-          <h3>Plus</h3>
-          <p class="price">$6<span>/mo</span></p>
-          <p class="price-desc">We watch your bills and switch you automatically.</p>
+        <div class="compare-divider"><div class="dot">SW</div></div>
+        <div class="compare-col new">
+          <span class="compare-label">The SWITCH Way</span>
           <ul>
-            <li>Everything in Free</li>
-            <li>Automatic switching</li>
-            <li>Price-hike alerts</li>
-            <li>Priority support</li>
+            <li>FluxShares make positions liquid and transferable</li>
+            <li>FlowMesh aggregates and routes across venues automatically</li>
+            <li>ZeroVeil shields intent before it settles onchain</li>
+            <li>IntentFlow + PreFlight abstract the complexity away</li>
           </ul>
-          <a href="#contact" class="btn btn-primary">Get started</a>
         </div>
+      </div>
+    </div>
+  </section>
 
-        <div class="price-card">
-          <h3>Family</h3>
-          <p class="price">$12<span>/mo</span></p>
-          <p class="price-desc">Everything in Plus, for up to 5 accounts.</p>
-          <ul>
-            <li>Everything in Plus</li>
-            <li>5 linked accounts</li>
-            <li>Shared savings dashboard</li>
-            <li>Phone support</li>
-          </ul>
-          <a href="#contact" class="btn btn-outline">Get started</a>
+  <!-- ARCHITECTURE: SEVEN LAYERS -->
+  <section id="architecture">
+    <div class="wrap">
+      <div class="section-head center reveal">
+        <p class="eyebrow" style="justify-content:center;">The Network</p>
+        <h2 class="h2">Seven layers.<br>One path for capital.</h2>
+        <p class="lede center">Every deposit moves through the same route — from raw capital to settled, private execution — with AI intelligence checking risk at every hop.</p>
+      </div>
+
+      <div class="layers-scroll reveal">
+        <div class="layers">
+          <div class="layer">
+            <span class="numeral">I</span>
+            <div class="kicker">Capital Layer</div>
+            <h4>FlowLayer</h4>
+            <p>Deposits enter and are allocated per the strategy's rules.</p>
+          </div>
+          <div class="layer">
+            <span class="numeral">II</span>
+            <div class="kicker">Representation</div>
+            <h4>FluxShares</h4>
+            <p>The position becomes liquid, standardized, and transferable.</p>
+          </div>
+          <div class="layer">
+            <span class="numeral">III</span>
+            <div class="kicker">Liquidity</div>
+            <h4>FlowMesh</h4>
+            <p>The network finds the route across every supported venue.</p>
+          </div>
+          <div class="layer">
+            <span class="numeral">IV</span>
+            <div class="kicker">Intelligence</div>
+            <h4>SwitchMind</h4>
+            <p>Market, liquidity, and portfolio data are scored for risk.</p>
+          </div>
+          <div class="layer">
+            <span class="numeral">V</span>
+            <div class="kicker">Execution</div>
+            <h4>IntentFlow → ShieldRoute</h4>
+            <p>The transaction is simulated, then routed to reduce MEV.</p>
+          </div>
+          <div class="layer">
+            <span class="numeral">VI</span>
+            <div class="kicker">Privacy</div>
+            <h4>ZeroVeil</h4>
+            <p>Intent is shielded — the chain sees only what it must.</p>
+          </div>
+          <div class="layer">
+            <span class="numeral">VII</span>
+            <div class="kicker">Market</div>
+            <h4>Shadow Markets</h4>
+            <p>The transaction settles onchain, privately and finally.</p>
+          </div>
+        </div>
+      </div>
+      <p class="layers-caption reveal">Scroll to trace a deposit's route — the same seven-layer path every SWITCH transaction follows.</p>
+    </div>
+  </section>
+
+  <!-- FLUXSHARES -->
+  <section id="fluxshares">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <p class="eyebrow">The Primitive</p>
+        <h2 class="h2">From locked position<br>to liquid asset</h2>
+        <p class="lede">A FluxShare represents your proportional exposure to a SWITCH strategy — standardized, transferable, and built to plug into the rest of DeFi.</p>
+      </div>
+
+      <div class="stepper">
+        <div class="step reveal"><span class="num">01</span><h5>Deploy</h5><p>Deposit supported assets into a SWITCH strategy.</p></div>
+        <div class="step reveal"><span class="num">02</span><h5>Allocate</h5><p>FlowLayer allocates capital per the strategy's rules.</p></div>
+        <div class="step reveal"><span class="num">03</span><h5>Issue</h5><p>You receive FluxShares for your proportional exposure.</p></div>
+        <div class="step reveal"><span class="num">04</span><h5>Generate</h5><p>The strategy may generate fees or supported yield.</p></div>
+        <div class="step reveal"><span class="num">05</span><h5>Exit</h5><p>Redeem per the applicable rules and available liquidity.</p></div>
+      </div>
+
+      <div class="equation reveal">
+        <div class="eq-main">FluxShare Value = Net Strategy Assets ÷ Outstanding FluxShares</div>
+        <div class="eq-sub">Value moves with asset prices, strategy performance, fees, and market conditions. <strong>FluxShares do not represent guaranteed returns.</strong></div>
+      </div>
+
+      <div class="trait-row reveal">
+        <span class="trait-chip">Transferable</span>
+        <span class="trait-chip">Composable</span>
+        <span class="trait-chip">Standardized</span>
+        <span class="trait-chip">Capital-efficient</span>
+        <span class="trait-chip">Programmable</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- MODULES -->
+  <section id="modules">
+    <div class="wrap">
+      <div class="section-head center reveal">
+        <p class="eyebrow" style="justify-content:center;">The Modules</p>
+        <h2 class="h2">Purpose-built infrastructure,<br>not one big app</h2>
+      </div>
+      <div class="grid cols-3-m" style="margin-top:56px;">
+        <div class="module-card reveal"><span class="mod-tag">Liquidity</span><h4>FlowMesh</h4><span class="tagline">Intelligent route discovery</span><p>Aggregates supported venues and evaluates depth, price impact, slippage, and gas — so you're not comparing pools by hand.</p></div>
+        <div class="module-card reveal"><span class="mod-tag">Execution</span><h4>IntentFlow</h4><span class="tagline">State the outcome, not the path</span><p>Express what you want — the network finds how to get there.</p></div>
+        <div class="module-card reveal"><span class="mod-tag">Execution</span><h4>PreFlight</h4><span class="tagline">Know before you settle</span><p>Simulates the transaction before it finalizes — output, slippage, and route behavior.</p></div>
+        <div class="module-card reveal"><span class="mod-tag">Execution</span><h4>ShieldRoute</h4><span class="tagline">MEV-aware routing</span><p>Reduces avoidable exposure to adverse execution — never claims to eliminate MEV entirely.</p></div>
+        <div class="module-card reveal"><span class="mod-tag">Privacy</span><h4>ZeroVeil</h4><span class="tagline">Reveal only what must be verified</span><p>Zero-knowledge systems and selective disclosure, implementation varies by chain.</p></div>
+        <div class="module-card reveal"><span class="mod-tag">Intelligence</span><h4>SwitchMind</h4><span class="tagline">AI market &amp; risk intelligence</span><p>Analyzes market, liquidity, and portfolio data to augment — not replace — your decisions.</p></div>
+        <div class="module-card reveal"><span class="mod-tag">Market</span><h4>Shadow Markets</h4><span class="tagline">Private digital &amp; tokenized access</span><p>Crypto and tokenized real-world markets, where legally and technically supported.</p></div>
+        <div class="module-card reveal"><span class="mod-tag">Capital</span><h4>FlowLayer</h4><span class="tagline">The accounting core</span><p>Deploys, allocates, and accounts for productive positions across every strategy.</p></div>
+        <div class="module-card reveal"><span class="mod-tag">Representation</span><h4>FluxShares</h4><span class="tagline">The liquid primitive</span><p>Standardized, transferable exposure — the unit every other module operates on.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SWITCHMIND SPOTLIGHT -->
+  <section id="switchmind">
+    <div class="wrap">
+      <div class="mind-wrap">
+        <div class="vault-dial reveal" style="margin:0 auto;">
+          <div class="ring r1"></div>
+          <div class="ring r2"></div>
+          <div class="ring r3"></div>
+          <div class="core"><span>SwitchMind</span></div>
+        </div>
+        <div class="reveal">
+          <p class="eyebrow">Always Watching</p>
+          <h2 class="h2">Risk intelligence that<br>never sleeps</h2>
+          <p class="lede">SwitchMind converts market, liquidity, and portfolio data into signals you can act on — three layers deep.</p>
+          <div class="mind-sub">
+            <div class="sub-item"><span class="idx">01</span><div><h5>SignalScore</h5><p>Converts volatility, depth, and concentration into one interpretable score. An indicator, not a guarantee.</p></div></div>
+            <div class="sub-item"><span class="idx">02</span><div><h5>PulseWatch</h5><p>Continuously monitors for volatility spikes and liquidity deterioration.</p></div></div>
+            <div class="sub-item"><span class="idx">03</span><div><h5>SignalGuard</h5><p>Alerts you the moment defined or model-detected risk conditions trigger.</p></div></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- STATS BAND -->
+  <section id="stats" style="padding-top:0;padding-bottom:0;">
+    <div class="wrap">
+      <div class="stats-band reveal">
+        <div class="stat"><div class="big"><span data-count="7" data-format="roman">0</span></div><div class="cap">Architecture Layers</div></div>
+        <div class="stat"><div class="big"><span data-count="9" data-format="roman">0</span></div><div class="cap">Core Modules</div></div>
+        <div class="stat"><div class="big"><span data-count="11" data-format="roman">0</span></div><div class="cap">Risk Categories Modeled</div></div>
+        <div class="stat"><div class="big"><span data-count="6" data-format="roman">0</span></div><div class="cap">Roadmap Phases</div></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SECURITY / RISK -->
+  <section id="risk">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <p class="eyebrow">Security &amp; Risk</p>
+        <h2 class="h2">Every layer documented.<br>Every risk disclosed.</h2>
+        <p class="lede">SWITCH spans onchain and offchain components — they don't carry the same trust guarantees. The full risk framework covers eleven categories in detail, from smart contract risk to AI risk.</p>
+      </div>
+      <div class="risk-row reveal">
+        <span class="risk-chip">Smart Contract</span>
+        <span class="risk-chip">Market</span>
+        <span class="risk-chip">Liquidity</span>
+        <span class="risk-chip">Strategy</span>
+        <span class="risk-chip">Impermanent Loss</span>
+        <span class="risk-chip">Execution</span>
+        <span class="risk-chip">Oracle</span>
+        <span class="risk-chip">MEV</span>
+        <span class="risk-chip">RWA</span>
+        <span class="risk-chip">Privacy</span>
+        <span class="risk-chip">AI</span>
+      </div>
+      <a class="btn btn-ghost reveal" style="margin-top:32px;" href="#faq">Read common questions →</a>
+    </div>
+  </section>
+
+  <!-- ROADMAP -->
+  <section id="roadmap">
+    <div class="wrap">
+      <div class="section-head center reveal">
+        <p class="eyebrow" style="justify-content:center;">The Path Forward</p>
+        <h2 class="h2">Six phases</h2>
+      </div>
+      <div class="roadmap-scroll reveal">
+        <div class="roadmap-track">
+          <div class="rm-phase"><span class="rm-num">Phase 01</span><h5>Foundation</h5><ul><li>Core architecture</li><li>FlowLayer development</li><li>Initial FlowCells</li><li>FluxShare framework</li></ul></div>
+          <div class="rm-phase"><span class="rm-num">Phase 02</span><h5>Liquid Capital</h5><ul><li>Expanded FlowCells</li><li>Additional FluxShares</li><li>Portfolio analytics</li><li>DeFi composability</li></ul></div>
+          <div class="rm-phase"><span class="rm-num">Phase 03</span><h5>Intelligent Execution</h5><ul><li>FlowMesh</li><li>IntentFlow</li><li>PreFlight</li><li>SwitchMind</li></ul></div>
+          <div class="rm-phase"><span class="rm-num">Phase 04</span><h5>Private Execution</h5><ul><li>ShieldRoute</li><li>ZeroVeil</li><li>MEV-aware settlement</li><li>Gas abstraction</li></ul></div>
+          <div class="rm-phase"><span class="rm-num">Phase 05</span><h5>Shadow Markets</h5><ul><li>Tokenized assets</li><li>RWA liquidity</li><li>Institutional integrations</li></ul></div>
+          <div class="rm-phase"><span class="rm-num">Phase 06</span><h5>Network Expansion</h5><ul><li>Additional chains</li><li>Cross-chain FluxShares</li><li>Advanced AI strategy infra</li></ul></div>
         </div>
       </div>
     </div>
   </section>
 
   <!-- FAQ -->
-  <section class="faq" id="faq">
-    <div class="container">
-      <div class="section-head">
-        <p class="eyebrow">FAQ</p>
-        <h2>Questions, answered</h2>
+  <section id="faq">
+    <div class="wrap">
+      <div class="section-head center reveal">
+        <p class="eyebrow" style="justify-content:center;">Questions</p>
+        <h2 class="h2">Frequently asked</h2>
       </div>
-
-      <div class="faq-list">
-        <details class="faq-item" open>
-          <summary>Is Switch really free to use?</summary>
-          <p>Yes. Comparing plans and switching manually is completely free. You only pay if you want automatic switching and alerts on the Plus or Family plan.</p>
-        </details>
-        <details class="faq-item">
-          <summary>Will switching affect my service?</summary>
-          <p>No. We time every switch so there's no gap in coverage — your lights stay on and your internet stays connected.</p>
-        </details>
-        <details class="faq-item">
-          <summary>Is my data safe?</summary>
-          <p>Yes. All data is encrypted in transit and at rest, and we never sell your personal information to third parties.</p>
-        </details>
-        <details class="faq-item">
-          <summary>Can I cancel anytime?</summary>
-          <p>Absolutely. There's no lock-in on any plan — cancel with one click, whenever you like.</p>
-        </details>
+      <div class="faq-list reveal" style="margin-top:44px;">
+        <div class="faq-item open">
+          <button class="faq-q"><span>What is SWITCH Protocol?</span><span class="plus"></span></button>
+          <div class="faq-a"><div class="faq-a-inner"><p>SWITCH is an intelligent capital network connecting liquidity, yield, execution, privacy, and market intelligence in one architecture, built around FluxShares — a standardized representation of productive capital.</p></div></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q"><span>Is yield or return guaranteed?</span><span class="plus"></span></button>
+          <div class="faq-a"><div class="faq-a-inner"><p>No. FluxShare value moves with strategy performance, asset prices, fees, and market conditions. SWITCH does not treat guaranteed returns as its economic model — see the Risk &amp; Security section above and the disclaimer in the footer for full detail.</p></div></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q"><span>What makes FluxShares different from a normal LP token?</span><span class="plus"></span></button>
+          <div class="faq-a"><div class="faq-a-inner"><p>FluxShares are standardized across strategies and designed to be transferable and composable with compatible DeFi infrastructure, rather than existing only as an internal vault record.</p></div></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q"><span>Can SWITCH eliminate MEV entirely?</span><span class="plus"></span></button>
+          <div class="faq-a"><div class="faq-a-inner"><p>No. ShieldRoute is designed to reduce avoidable exposure to adverse execution, not to guarantee that all MEV can be eliminated.</p></div></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q"><span>What is Shadow Markets?</span><span class="plus"></span></button>
+          <div class="faq-a"><div class="faq-a-inner"><p>SWITCH's privacy-oriented market infrastructure, covering supported crypto markets and tokenized real-world assets where legally and technically supported. Tokenization does not by itself create legal ownership of an underlying asset.</p></div></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q"><span>Should I treat SwitchMind's signals as financial advice?</span><span class="plus"></span></button>
+          <div class="faq-a"><div class="faq-a-inner"><p>No. SwitchMind's outputs, including SignalScore, are informational indicators meant to augment decisions, not guaranteed predictions.</p></div></div>
+        </div>
       </div>
     </div>
   </section>
 
-  <!-- CTA -->
-  <section class="cta" id="contact">
-    <div class="container cta-inner">
-      <h2>Ready to stop overpaying?</h2>
-      <p>Join thousands of people who've already made the switch.</p>
-      <form class="cta-form" id="ctaForm">
-        <input type="email" placeholder="Enter your email" required aria-label="Email address" />
-        <button type="submit" class="btn btn-light">Get started free</button>
-      </form>
-      <p class="form-status" id="formStatus" role="status"></p>
+  <!-- FINAL CTA -->
+  <section id="cta">
+    <div class="wrap">
+      <div class="cta-panel reveal">
+        <p class="eyebrow" style="justify-content:center;">Version 1.0</p>
+        <h2>Capital should never choose between<br>being productive and being <em>useful.</em></h2>
+        <p>Every layer, mechanic, and risk disclosure is on this page — no PDF required.</p>
+        <div class="hero-ctas">
+          <a class="btn btn-primary" href="#architecture">Revisit the Architecture</a>
+          <a class="btn btn-ghost" href="#risk">Review the Risk Framework</a>
+        </div>
+      </div>
     </div>
   </section>
 
-  <!-- Footer -->
-  <footer class="footer">
-    <div class="container footer-inner">
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="footer-top">
       <div class="footer-brand">
-        <a href="#top" class="logo">
-          <span class="logo-mark">S</span>
-          <span class="logo-text">Switch</span>
-        </a>
-        <p>Compare, switch, and save on every bill you have.</p>
+        <a class="wordmark" href="#top">SWITCH</a>
+        <p>The Intelligent Capital Network. Liquidity, yield, execution, privacy, and intelligence — one architecture.</p>
       </div>
-
       <div class="footer-cols">
-        <div>
-          <h4>Product</h4>
-          <a href="#features">Features</a>
-          <a href="#how-it-works">How it works</a>
-          <a href="#pricing">Pricing</a>
+        <div class="footer-col">
+          <h6>Protocol</h6>
+          <ul>
+            <li><a href="#pillars">Pillars</a></li>
+            <li><a href="#architecture">Architecture</a></li>
+            <li><a href="#fluxshares">FluxShares</a></li>
+            <li><a href="#modules">Modules</a></li>
+          </ul>
         </div>
-        <div>
-          <h4>Company</h4>
-          <a href="#top">About</a>
-          <a href="#faq">FAQ</a>
-          <a href="#contact">Contact</a>
-        </div>
-        <div>
-          <h4>Legal</h4>
-          <a href="#top">Privacy</a>
-          <a href="#top">Terms</a>
+        <div class="footer-col">
+          <h6>Reference</h6>
+          <ul>
+            <li><a href="#risk">Risk framework</a></li>
+            <li><a href="#roadmap">Roadmap</a></li>
+            <li><a href="#faq">FAQ</a></li>
+          </ul>
         </div>
       </div>
     </div>
-    <div class="container footer-bottom">
-      <p>&copy; <span id="year"></span> Switch. All rights reserved.</p>
+    <div class="footer-bottom">
+      <span>SWITCH PROTOCOL</span>
+      <span>NETWORK V1.0</span>
     </div>
-  </footer>
+    <p class="footer-disclaimer">This site is informational only and does not constitute financial, investment, legal, or tax advice. Digital assets and DeFi infrastructure involve substantial risk, including possible loss of capital. Yield is not guaranteed. Features described may change before or during development — see the Risk &amp; Security section above for the complete risk framework and disclaimer.</p>
+  </div>
+</footer>
 
-  <script src="js/script.js"></script>
+<script src="js/script.js"></script>
 </body>
 </html>

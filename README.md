@@ -1,6 +1,6 @@
-# Switch
+# Switch Protocol
 
-Marketing website for Switch — a plain HTML/CSS/JS static site with no build step required.
+Marketing website for SWITCH — an intelligent capital network (FluxShares, private MEV-aware execution, AI risk intelligence). Plain HTML/CSS/JS static site, no build step required. Visual identity: "Vault" — institutional minimal, warm concrete, ink, bottle-green, brass hairlines.
 
 ## Run locally
 
